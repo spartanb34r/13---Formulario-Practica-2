@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Adopcion de mascotas - Mascotas Disponibles</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class="fondo-y-tipo-de-letra">
+        <header class="header">
+            <a href="menu principal.html" class="link-limpio">Ver mascotas disponibles</a>
+            <a href="registro de mascotas.html" class="link-limpio">Registrar mascotas</a>
+            <a href="login.html" class="link-limpio" style="font-size: 20px;">Cerrar Sesión</a>
+        </header>
+        
+        <div class="contenedor-principal">
+            <h1 style="margin-top: 120px;">Mascotas Disponibles para Adopción</h1>
+            
+            <div id="listaMascotas" class="grid-mascotas">
+                <!-- Las mascotas se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+        
+        <script src="java.js"></script>
+        <script>
+            cargarMascotas();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Adopcion de mascotas - Registrar Mascota</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class="fondo-y-tipo-de-letra">
+        <header class="header">
+            <a href="menu principal.html" class="link-limpio">Ver mascotas disponibles</a>
+            <a href="registro de mascotas.html" class="link-limpio">Registrar mascotas</a>
+            <a href="login.html" class="link-limpio" style="font-size: 20px;">Cerrar Sesión</a>
+        </header>
+        
+        <div class="alinear-centro-login-registro" style="margin-top: 120px;">
+            <h1>Registrar Nueva Mascota</h1>
+            
+            <input type="text" id="nombreMascota" placeholder="Nombre de la mascota *" class="espacio input-mascota">
+            
+            <input type="number" id="edadMascota" placeholder="Edad (años) *" class="espacio input-mascota">
+            
+            <input type="number" step="0.01" id="tamanoMascota" placeholder="Tamaño (metros)" class="espacio input-mascota">
+            
+            <select id="sexoMascota" class="espacio input-mascota">
+                <option value="">Selecciona el sexo *</option>
+                <option value="Macho">Macho</option>
+                <option value="Hembra">Hembra</option>
+            </select>
+            
+            <input type="text" id="razaMascota" placeholder="Raza *" class="espacio input-mascota">
+            
+            <textarea id="historiaMascota" placeholder="Historia de la mascota (cómo llegó, de dónde viene, etc.)" class="espacio input-mascota" rows="4"></textarea>
+            
+            <select id="estadoSalud" class="espacio input-mascota">
+                <option value="">Estado de salud</option>
+                <option value="Excelente">Excelente</option>
+                <option value="Bueno">Bueno</option>
+                <option value="Regular">Regular</option>
+                <option value="Requiere atención">Requiere atención</option>
+            </select>
+            
+            <p style="color: #555; font-size: 14px;">* Campos obligatorios</p>
+            
+            <button type="button" class="espacio boton-principal" onclick="registrarMascota()">Registrar Mascota</button>
+            <a href="menu principal.html" class="espacio link-secundario">Volver al menú principal</a>
+        </div>
+        
+        <script src="java.js"></script>
+    </body>
+</html>
